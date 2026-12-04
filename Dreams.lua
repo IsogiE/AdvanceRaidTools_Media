@@ -26,6 +26,7 @@ local DREAMS = {
     { "lazelr2", "lazelr2.png", 512, 347 },
     { "ronkas", "ronkas.png", 430, 347 },
     { "kreem", "kreem.png", 452, 390 },
+    { "bellyrub", "bellyrub.png", 311, 257 },
 }
 
 ART_Media = ART_Media or {}
